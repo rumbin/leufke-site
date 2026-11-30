@@ -107,52 +107,52 @@ Prices
 			<th class="border-top border-bottom border-right align-right">Child 1+/6+ yrs.</th>
 		</tr>
 		<tr>
-			<td class="border-bottom border-left border-right">22.12.2025 &ndash; 06.03.2026</td>
-			<td class="border-bottom border-right align-right">66.- &euro;</td>
+			<td class="border-bottom border-left border-right">19.12.2026 &ndash; 05.03.2027</td>
+			<td class="border-bottom border-right align-right">72.- &euro;</td>
 			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
 		</tr>
 		<tr>
-			<td class="border-bottom border-left border-right">07.03.2026 &ndash; 10.04.2026</td>
-			<td class="border-bottom border-right align-right">68.- &euro;</td>
-			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
-		</tr>
-		<tr>
-			<td class="border-bottom border-left border-right">11.04.2026 &ndash; 22.05.2026</td>
-			<td class="border-bottom border-right align-right">66.- &euro;</td>
-			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
-		</tr>
-		<tr>
-			<td class="border-bottom border-left border-right">23.05.2026 &ndash; 12.06.2026</td>
+			<td class="border-bottom border-left border-right">06.03.2027 &ndash; 26.03.2027</td>
 			<td class="border-bottom border-right align-right">70.- &euro;</td>
 			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
 		</tr>
 		<tr>
-			<td class="border-bottom border-left border-right">13.06.2026 &ndash; 04.09.2026</td>
-			<td class="border-bottom border-right align-right">72.- &euro;</td>
-			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
-		</tr>
-		<tr>
-			<td class="border-bottom border-left border-right">05.09.2026 &ndash; 30.10.2026</td>
+			<td class="border-bottom border-left border-right">27.03.2027 &ndash; 14.05.2027</td>
 			<td class="border-bottom border-right align-right">68.- &euro;</td>
 			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
 		</tr>
 		<tr>
-			<td class="border-bottom border-left border-right">31.10.2026 &ndash; 18.12.2026</td>
-			<td class="border-bottom border-right align-right">66.- &euro;</td>
-			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
-		</tr>
-		<tr>
-			<td class="border-bottom border-left border-right">19.12.2026 &ndash; 07.03.2027</td>
+			<td class="border-bottom border-left border-right">15.05.2027 &ndash; 18.06.2027</td>
 			<td class="border-bottom border-right align-right">72.- &euro;</td>
 			<td class="border-bottom border-right align-right">18.- &euro;</td>
-			<td class="border-bottom border-right align-right">6.- / 15.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
+		</tr>
+		<tr>
+			<td class="border-bottom border-left border-right">19.06.2027 &ndash; 03.09.2027</td>
+			<td class="border-bottom border-right align-right">74.- &euro;</td>
+			<td class="border-bottom border-right align-right">18.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
+		</tr>
+		<tr>
+			<td class="border-bottom border-left border-right">04.09.2027 &ndash; 29.10.2027</td>
+			<td class="border-bottom border-right align-right">70.- &euro;</td>
+			<td class="border-bottom border-right align-right">18.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
+		</tr>
+		<tr>
+			<td class="border-bottom border-left border-right">30.10.2027 &ndash; 17.12.2027</td>
+			<td class="border-bottom border-right align-right">68.- &euro;</td>
+			<td class="border-bottom border-right align-right">18.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
+		</tr>
+		<tr>
+			<td class="border-bottom border-left border-right">18.12.2027 &ndash; 18.02.2028</td>
+			<td class="border-bottom border-right align-right">74.- &euro;</td>
+			<td class="border-bottom border-right align-right">18.- &euro;</td>
+			<td class="border-bottom border-right align-right">6.- / 12.- &euro;</td>
 		</tr>
 	</table>
 
